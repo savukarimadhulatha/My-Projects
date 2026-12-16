@@ -49,8 +49,4 @@ This app lets you manage your tasks directly from the terminal: add new tasks, v
    docker run -it java-todolist
    ```
 
----
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+--.
